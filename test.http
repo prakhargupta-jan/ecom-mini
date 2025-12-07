@@ -1,0 +1,25 @@
+@baseUrl = http://localhost:8080
+
+### Health Check Route
+GET {{baseUrl}}/health
+
+### Get All Products
+GET {{baseUrl}}/products
+
+### Create a New Order
+POST {{baseUrl}}/orders
+Content-Type: application/json
+
+{
+    "customerId": 123,
+    "items": [
+        {
+            "productId": 1,
+            "quantity": 2
+        },
+        {
+            "productId": 3,
+            "quantity": 1
+        }
+    ]
+}
